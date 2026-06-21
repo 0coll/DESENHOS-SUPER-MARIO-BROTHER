@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine Mario Bros - O Filme</title>
+    <style>
+        /* Reset básico e configurações de tela */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            /* Fundo usando o pôster com uma camada escura por cima para dar foco aos vídeos */
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.95)), url('poster.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* Efeito Glassmorphism (vidro translúcido) no painel principal */
+        .main-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+        }
+
+        /* Banner gigante no topo */
+        .hero-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-bottom: 4px solid #E52521; /* Linha Vermelha do Mario */
+        }
+
+        .content { padding: 30px; }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            color: #F8E000; /* Amarelo Moeda */
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        p.subtitle {
+            text-align: center;
+            color: #ccc;
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        /* Blocos individuais de cada filme */
+        .movie-section {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .movie-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Miniaturas (Thumbnails) ao lado dos títulos */
+        .movie-thumb {
+            width: 120px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #43B047; /* Verde Luigi */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #fff;
+        }
+
+        /* Container que mantém o vídeo responsivo na proporção 16:9 */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            background-color: #000;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Imagens extras no rodapé */
+        .footer-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-images img {
+            width: auto;
+            height: 120px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="main-panel">
+        
+        <!-- BANNER PRINCIPAL -->
+        <img src="Sequencia-de-Super-Mario-Bros.-O-Filme-ganha-titulo-e-data-de-estreia-1.jpg" alt="Super Mario Bros" class="hero-image">
+        
+        <div class="content">
+            <h1>Cine Mario Bros.</h1>
+            <p class="subtitle">Sessão de Cinema Exclusiva</p>
+
+            <!-- FILME 1: SUPER MARIO O FILME -->
+            <div class="movie-section">
+                <div class="movie-header">
+                    <img src="20221130-ovicio-super-mario-bros-filmes-6-555x555.jpg" alt="Mario e Luigi" class="movie-thumb" style="border-color: #43B047;">
+                    <h2>Super Mario Bros. - O Filme</h2>
+                </div>
+                <div class="video-wrapper">
+                    <!-- Novo link do OneDrive inserido aqui -->
+                    <iframe src="https://1drv.ms/v/c/46c179574cd33b7c/IQRYuzWdPN-QRbsZRUhBfzFDAQLBdy6XZWGvmvrL8iVNj2o" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <!-- FILME 2: SUPER MARIO GALAXY -->
+            <div class="movie-section">
+                <div class="movie-header">
+                    <img src="hq720.jpg" alt="Yoshi" class="movie-thumb" style="border-color: #E52521;">
+                    <h2>Super Mario Galaxy</h2>
+                </div>
+                <div class="video-wrapper">
+                    <!-- Novo link do OneDrive inserido aqui -->
+                    <iframe src="https://1drv.ms/v/c/46c179574cd33b7c/IQQIf4BZ4h9XR5lqNQy6RfiHAR0UiDyFgg1FaMsho9OPgQE" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <!-- RODAPÉ COM O RESTO DO ELENCO -->
+            <div class="footer-images">
+                <img src="images.jpeg" alt="Elenco Mario">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
